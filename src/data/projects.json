@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Prototype for 'Ronaq Al-nadafa'",
+    "description": "A comprehensive cleaning services application.",
+    "tags": ["Miro", "Figma"],
+    "image": "nadafa.png",
+    "live": "https://miro.com/app/board/uXjVIhvCdVo=/?share_link_id=349590327278",
+    "repo": "#"
+  },
+  {
+    "id": 2,
+    "title": "DOM To-Do - Task Manager",
+    "description": "A dynamic task management app built with DOM manipulation, featuring real-time updates and interactive filtering.",
+    "tags": ["Html", "Javascript", "Dom"],
+    "image": "todoliste.png",
+    "live": "https://dom-todo-malika.vercel.app/",
+    "repo": "#"
+  },
+  {
+    "id": 3,
+    "title": "Malika Accessories - E-commerce Jewelry Website",
+    "description": "Modern online store for premium accessories with smooth animations and responsive design.",
+    "tags": ["Javascript", "Tailwind"],
+    "image": "landingpage.png",
+    "live": "https://malika-elmaich.github.io/-landing-page/",
+    "repo": "#"
+  }
+]
